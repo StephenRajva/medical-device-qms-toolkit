@@ -1,0 +1,34 @@
+doc_id,title,type,owner_dept,iso13485_clause,revision,status,effective_date,review_period_months,location
+SOP-QA-001,Quality Manual,SOP,QA/RA,4.2.2,02,Released,2025-03-26,24,svn://qms/sop/SOP-QA-001
+SOP-QA-002,Control of Documents,SOP,QA/RA,4.2.4,05,Released,2026-07-12,24,svn://qms/sop/SOP-QA-002
+SOP-QA-003,Control of Records,SOP,QA/RA,4.2.5,03,Released,2025-07-25,24,svn://qms/sop/SOP-QA-003
+SOP-QA-004,Management Review,SOP,QA/RA,5.6,06,Released,2025-04-07,24,svn://qms/sop/SOP-QA-004
+SOP-HR-001,"Competence, Training and Awareness",SOP,HR,6.2,01,Released,2026-11-09,24,svn://qms/sop/SOP-HR-001
+SOP-QA-005,Infrastructure and Work Environment,SOP,Manufacturing,6.3,04,Released,2024-10-13,24,svn://qms/sop/SOP-QA-005
+SOP-RD-001,Design and Development Planning and Control,SOP,R&D Software,7.3,05,Released,2026-03-28,24,svn://qms/sop/SOP-RD-001
+SOP-RD-002,Design Change Control (ECR/ECN),SOP,R&D Mechanical,7.3.9,02,Released,2025-07-29,24,svn://qms/sop/SOP-RD-002
+SOP-RA-001,Risk Management (ISO 14971),SOP,QA/RA,7.1,05,Released,2025-05-09,24,svn://qms/sop/SOP-RA-001
+SOP-RD-003,Software Development Life Cycle (IEC 62304),SOP,R&D Software,7.3,04,Released,2025-10-12,24,svn://qms/sop/SOP-RD-003
+SOP-PU-001,Purchasing and Supplier Control,SOP,Purchasing,7.4,06,Released,2026-06-21,24,svn://qms/sop/SOP-PU-001
+SOP-MF-001,Production and Process Control,SOP,Manufacturing,7.5,05,Released,2026-06-20,24,svn://qms/sop/SOP-MF-001
+SOP-MF-002,Identification and Traceability,SOP,Manufacturing,7.5.8,05,Released,2025-10-19,24,svn://qms/sop/SOP-MF-002
+SOP-SV-001,Servicing,SOP,Service,7.5.4,06,Released,2024-11-22,24,svn://qms/sop/SOP-SV-001
+SOP-QA-006,Control of Monitoring and Measuring Equipment,SOP,Manufacturing,7.6,06,Released,2026-09-18,24,svn://qms/sop/SOP-QA-006
+SOP-QA-007,Feedback and Complaint Handling,SOP,QA/RA,8.2.1,02,Released,2025-03-27,24,svn://qms/sop/SOP-QA-007
+SOP-RA-002,Reporting to Regulatory Authorities (Vigilance),SOP,QA/RA,8.2.3,01,Released,2026-01-18,24,svn://qms/sop/SOP-RA-002
+SOP-QA-008,Internal Audit,SOP,QA/RA,8.2.4,01,Released,2026-02-20,24,svn://qms/sop/SOP-QA-008
+SOP-QA-009,Control of Nonconforming Product,SOP,QA/RA,8.3,04,Released,2025-03-23,24,svn://qms/sop/SOP-QA-009
+SOP-QA-010,Analysis of Data,SOP,QA/RA,8.4,06,Released,2025-10-22,24,svn://qms/sop/SOP-QA-010
+SOP-QA-011,Corrective and Preventive Action (CAPA),SOP,QA/RA,8.5.2,03,Released,2025-09-11,24,svn://qms/sop/SOP-QA-011
+SOP-RA-003,Post-Market Surveillance,SOP,QA/RA,8.2.1,04,Released,2025-04-11,24,svn://qms/sop/SOP-RA-003
+DHF-001,Software Requirements Specification,DHF,R&D Software,7.3.10,04,Released,2026-09-25,24,svn://qms/dhf/DHF-001
+DHF-002,Design Input Requirements,DHF,R&D Mechanical,7.3.10,03,Released,2026-10-14,24,svn://qms/dhf/DHF-002
+DHF-003,Risk Management Plan,DHF,QA/RA,7.3.10,01,Released,2026-09-24,12,svn://qms/dhf/DHF-003
+DHF-004,Risk Management File,DHF,QA/RA,7.3.10,04,Released,2026-08-13,12,svn://qms/dhf/DHF-004
+DHF-005,Usability Engineering File,DHF,V&V,7.3.10,03,Released,2025-12-23,24,svn://qms/dhf/DHF-005
+DHF-006,Verification Protocol: Needle positioning accuracy,DHF,V&V,7.3.10,04,Released,2026-01-16,24,svn://qms/dhf/DHF-006
+DHF-007,Verification Report: Electrical safety (IEC 60601-1),DHF,V&V,7.3.10,03,Released,2026-05-01,24,svn://qms/dhf/DHF-007
+DHF-008,Device Master Record index,DHF,Manufacturing,7.3.10,04,Released,2026-02-12,24,svn://qms/dhf/DHF-008
+DHF-009,Instructions for Use,DHF,QA/RA,7.3.10,02,Released,2026-03-04,24,svn://qms/dhf/DHF-009
+DHF-010,Clinical Evaluation Report,DHF,QA/RA,7.3.10,04,Released,2025-11-27,12,svn://qms/dhf/DHF-010
+SOP-QA-002,Control of Documents,SOP,QA/RA,4.2.4,02,Released,2023-05-10,24,svn://qms/sop/SOP-QA-002

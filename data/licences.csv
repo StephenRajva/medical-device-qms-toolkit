@@ -1,0 +1,7 @@
+market,authority,regulation,item,number,issued,valid_until,next_action,next_due
+India,CDSCO (Central Licensing Authority),IMDR 2017,"Manufacturing licence, Class C (Form MD-9)",MFG/MD/2023/000xxx,2023-03-15,,Retention fee due every 5 years from issue,2028-03-15
+India,CDSCO,IMDR 2017,Test licence for new accessory (Form MD-13),TL/MD/2026/000xxx,2026-02-01,2029-01-31,Use before expiry,2029-01-31
+EU,Notified Body (fictional NB 9999),EU MDR 2017/745,"CE certificate, Class IIb",CE-NB9999-0457,2022-03-20,2027-03-19,Recertification audit and file submission,2027-03-19
+EU,Notified Body,EU MDR 2017/745,ISO 13485 certificate,QMS-NB9999-1121,2024-06-01,2027-05-31,Surveillance audit,2027-02-15
+US,FDA,21 CFR 807,Establishment registration and device listing,FEI 300xxxxxxx,2025-10-15,2026-12-31,Annual registration (Oct 1 - Dec 31),2026-12-31
+US,FDA,21 CFR 807 Subpart E,510(k) clearance,K23xxxx,2023-08-30,,Assess each design change for new 510(k),

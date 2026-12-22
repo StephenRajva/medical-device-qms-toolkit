@@ -1,0 +1,5 @@
+action_id,action,owner,due,closed
+MR-2026-1-A1,Reduce complaint closure time below 30 days,Meera (QA Manager),2026-06-30,2026-06-20
+MR-2026-1-A2,Qualify second power-supply source,Anand,2026-09-30,2026-12-01
+MR-2026-1-A3,Update CER with 2025 PMS data,Arjun (RA Lead),2026-10-31,
+MR-2026-1-A4,Add cybersecurity section to risk file,Karthik,2026-08-31,2026-08-25

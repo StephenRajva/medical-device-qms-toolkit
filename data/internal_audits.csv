@@ -1,0 +1,6 @@
+audit_id,date,clauses,scope,status,findings
+IA-2026-01,2026-02-10,"4.2, 5.6","Document control, Management review",Completed,1
+IA-2026-02,2026-04-14,"6.2, 7.4","Training, Purchasing",Completed,2
+IA-2026-03,2026-06-16,7.3,Design and development,Completed,1
+IA-2026-04,2026-09-08,"7.5, 7.6","Production, Measuring equipment",Completed,0
+IA-2026-05,2026-11-24,"8.2.1, 8.5","Feedback, CAPA",Completed,2

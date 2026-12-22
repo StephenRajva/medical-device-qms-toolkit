@@ -1,0 +1,53 @@
+area,item,finding,severity
+DCN release,DCN-2026-041,author cannot review or approve own change (independent review),Major
+DCN release,DCN-2026-042,"to_rev should be 03, not 04 (no skipped revisions)",Major
+DCN release,DCN-2026-043,redline / change summary not attached,Major
+DCN release,DCN-2026-045,document not in the controlled register,Major
+Design change,ECN-2026-018,V&V required but no evidence referenced; missing approval: RA; labeling impact flagged but IFU/label not listed in affected items,Major
+Design change,ECN-2026-019,risk_impact not documented; regulatory_impact not documented; rmf_updated decision not recorded; implemented before the record was complete,Major
+Document control,SOP-QA-002,"revisions 02, 05 both Released; obsolete the older one",Major
+Post-market surveillance,Arm noise,complaint signal: 4 in last 90 days (10.22x prior rate); evaluate for CAPA,Major
+Post-market surveillance,Cracked cover,complaint signal: 4 in last 90 days (5.11x prior rate); evaluate for CAPA,Major
+Regulatory,Establishment registration and device listing,Annual registration (Oct 1 - Dec 31) by 2026-12-31 (9 days),Major
+Risk management,H-07,control RC-07 has no verification of implementation/effectiveness,Major
+Risk management,H-09,initial risk 'Reduce as far as possible' has no risk control,Major
+Risk management,H-11,control RC-11 has no verification of implementation/effectiveness,Major
+Vigilance,COM-2026-001,Reportability assessment within the SOP-RA-002 timeline (IMDR / EU MDR vigilance / FDA MDR); QA + RA decision recorded,Major
+Vigilance,COM-2026-002,Reportability assessment within the SOP-RA-002 timeline (IMDR / EU MDR vigilance / FDA MDR); QA + RA decision recorded,Major
+Vigilance,COM-2026-019,Reportability assessment within the SOP-RA-002 timeline (IMDR / EU MDR vigilance / FDA MDR); QA + RA decision recorded,Major
+CAPA/NC/Complaint,COM-2026-005,"Complaint 'Cracked cover' open 31 days, past target 2026-12-21",Minor
+CAPA/NC/Complaint,COM-2026-006,"Complaint 'Cracked cover' open 37 days, past target 2026-12-15",Minor
+CAPA/NC/Complaint,COM-2026-007,"Complaint 'Calibration error message' open 154 days, past target 2026-08-20",Minor
+CAPA/NC/Complaint,COM-2026-009,"Complaint 'Documentation unclear' open 107 days, past target 2026-10-06",Minor
+CAPA/NC/Complaint,COM-2026-011,"Complaint 'Cracked cover' open 62 days, past target 2026-11-20",Minor
+CAPA/NC/Complaint,COM-2026-018,"Complaint 'Needle holder slip' open 87 days, past target 2026-10-26",Minor
+CAPA/NC/Complaint,COM-2026-019,"Complaint 'Needle holder slip' open 307 days, past target 2026-03-20",Minor
+CAPA/NC/Complaint,COM-2026-025,"Complaint 'Documentation unclear' open 182 days, past target 2026-07-23",Minor
+CAPA/NC/Complaint,NC-2026-031,"NC 'Supplier part out of tolerance' open 318 days, past target 2026-03-09",Minor
+CAPA/NC/Complaint,NC-2026-033,"NC 'Label misprint' open 49 days, past target 2026-12-03",Minor
+CAPA/NC/Complaint,NC-2026-035,"NC 'Torque not recorded' open 306 days, past target 2026-03-21",Minor
+CAPA/NC/Complaint,NC-2026-042,"NC 'Supplier part out of tolerance' open 280 days, past target 2026-04-16",Minor
+CAPA/NC/Complaint,NC-2026-044,"NC 'Supplier part out of tolerance' open 57 days, past target 2026-11-25",Minor
+CAPA/NC/Complaint,CAP-2026-047,"CAPA 'Software freeze field reports' open 195 days, past target 2026-09-08",Minor
+Document control,SOP-QA-005,review was due 2026-10-13 (70 days ago),Minor
+Document control,DHF-010,review was due 2026-11-27 (25 days ago),Minor
+Document control,SOP-SV-001,review was due 2026-11-22 (30 days ago),Minor
+Internal audit,4.1,clause group not covered by this year's audit programme,Minor
+Internal audit,5.1-5.5,clause group not covered by this year's audit programme,Minor
+Internal audit,7.1,clause group not covered by this year's audit programme,Minor
+Internal audit,7.2,clause group not covered by this year's audit programme,Minor
+Internal audit,8.3,clause group not covered by this year's audit programme,Minor
+Internal audit,8.4,clause group not covered by this year's audit programme,Minor
+Management review,MR-2026-1-A3,'Update CER with 2025 PMS data' overdue since 2026-10-31,Minor
+Regulatory,"CE certificate, Class IIb",Recertification audit and file submission by 2027-03-19 (87 days),Minor
+Regulatory,ISO 13485 certificate,Surveillance audit by 2027-02-15 (55 days),Minor
+Risk management,H-07,residual risk in reduce-as-far-as-possible region: document justification,Minor
+Risk management,H-09,residual risk in reduce-as-far-as-possible region: document justification,Minor
+Standards,ISO 14971,"Gap assessment 2007 -> 2019: list changed clauses, affected documents/tests, transition plan",Minor
+Standards,IEC 60601-1,"Gap assessment 2005+A1:2012 -> 2005+A1:2012+A2:2020: list changed clauses, affected documents/tests, transition plan",Minor
+Standards,IEC 62366-1,"Gap assessment 2015 -> 2015+A1:2020: list changed clauses, affected documents/tests, transition plan",Minor
+Traceability,DI-05,design input has no verification,Minor
+Traceability,RC-06,risk control not traced to any design input,Minor
+Traceability,RC-10,risk control not traced to any design input,Minor
+Traceability,RC-11,risk control not traced to any design input,Minor
+Training,Training matrix,12 person-document trainings on an old revision,Minor

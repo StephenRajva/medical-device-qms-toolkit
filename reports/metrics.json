@@ -1,0 +1,49 @@
+{
+  "findings": 52,
+  "by_severity": {
+    "Minor": 36,
+    "Major": 16
+  },
+  "by_area": {
+    "CAPA/NC/Complaint": 14,
+    "Internal audit": 6,
+    "Risk management": 5,
+    "DCN release": 4,
+    "Document control": 4,
+    "Traceability": 4,
+    "Regulatory": 3,
+    "Vigilance": 3,
+    "Standards": 3,
+    "Design change": 2,
+    "Post-market surveillance": 2,
+    "Management review": 1,
+    "Training": 1
+  },
+  "dcn_ready": "1/5",
+  "ecn_complete": "2/4",
+  "complaint_signals": [
+    "Arm noise",
+    "Cracked cover"
+  ],
+  "training_compliance": 0.787,
+  "capa_summary": {
+    "CAPA": {
+      "total": 10,
+      "open": 5,
+      "overdue": 1,
+      "median_days_to_close": 95.0
+    },
+    "Complaint": {
+      "total": 26,
+      "open": 10,
+      "overdue": 8,
+      "median_days_to_close": 27.5
+    },
+    "NC": {
+      "total": 18,
+      "open": 5,
+      "overdue": 5,
+      "median_days_to_close": 22.0
+    }
+  }
+}

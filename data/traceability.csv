@@ -1,0 +1,8 @@
+user_need_id,user_need,design_input_id,design_input,design_output,verification_ref,risk_control_id
+UN-01,Place needle at planned target accurately,DI-01,Positioning accuracy <= 2 mm,SRS-4.1; DWG-ARM-002,VR-2026-031,RC-03
+UN-02,Safe to use near patient,DI-02,Meets IEC 60601-1 leakage limits,SCH-PSU-001,VR-2026-035,RC-02
+UN-03,No unexpected motion,DI-03,Motion only with footswitch held; brake on release,SRS-5.2; DWG-BRK-001,VR-2026-011,RC-01
+UN-04,Correct patient data,DI-04,Patient ID confirmation before planning,SRS-3.4,VR-2026-014,RC-04
+UN-05,Readable guidance for all users,DI-05,Colour-blind-safe overlay,SRS-6.1 v2.3,,RC-07
+UN-06,Secure workstation,DI-06,"Role-based access, encrypted storage",SRS-8.1,VR-2026-022,RC-08
+UN-07,Recover safely from software fault,DI-07,Watchdog safe-stop within 500 ms,SRS-5.6,VR-2026-018,RC-05

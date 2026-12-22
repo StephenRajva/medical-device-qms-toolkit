@@ -1,0 +1,6 @@
+dcn_id,doc_id,from_rev,to_rev,reason,author,reviewer,approver,training_required,redline_attached
+DCN-2026-041,SOP-QA-011,03,04,Add CAPA effectiveness-check timeline,Meera (QA Manager),Arjun (RA Lead),Meera (QA Manager),True,True
+DCN-2026-042,SOP-RD-002,02,04,Add regulatory impact assessment to ECN form,Suresh,Karthik,Meera (QA Manager),True,True
+DCN-2026-043,DHF-009,02,03,Update IFU warnings after risk review,Arjun (RA Lead),Farhan,Meera (QA Manager),False,False
+DCN-2026-044,SOP-MF-001,05,06,New torque check at final assembly,Ravi,Lakshmi,Meera (QA Manager),True,True
+DCN-2026-045,SOP-XX-999,01,02,Typo fix,Divya,,Meera (QA Manager),False,True

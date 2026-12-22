@@ -1,0 +1,12 @@
+hazard_id,hazard,hazardous_situation,harm,severity,probability,risk_control,control_id,verification_ref,residual_severity,residual_probability
+H-01,Mechanical energy,Arm moves unexpectedly during procedure,Laceration / needle misplacement,4,3,Motor brake + motion only while footswitch held,RC-01,VR-2026-011,4,1
+H-02,Electrical energy,Enclosure leakage current exceeds limit,Electric shock,5,2,Design per IEC 60601-1; insulation; leakage test,RC-02,VR-2026-035,5,1
+H-03,Information / accuracy,Needle path offset from planned target,Missed lesion / repeat biopsy / bleeding,4,3,Calibration check at start-up; accuracy verification,RC-03,VR-2026-031,4,1
+H-04,Software,Wrong patient images loaded,Procedure on wrong target,5,2,DICOM patient ID confirmation screen,RC-04,VR-2026-014,5,1
+H-05,Software,Application freezes mid-procedure,"Delay, extended radiation exposure",3,3,Watchdog + safe-stop; manual override,RC-05,VR-2026-018,3,2
+H-06,Biological,Patient-contact accessory not biocompatible,Irritation / sensitisation,3,2,ISO 10993 evaluation of materials,RC-06,BER-2025-002,3,1
+H-07,Use error,User misreads needle-path overlay,Needle misplacement,4,3,Colour-blind-safe palette; usability validation,RC-07,,4,2
+H-08,Cybersecurity,Unauthorised access to workstation,Altered plan / data breach,4,2,Role-based login; disk encryption; patching process,RC-08,VR-2026-022,4,1
+H-09,Mechanical,Needle holder releases under load,Needle drop / injury,4,3,,,,4,3
+H-10,Thermal,Motor surface overheats,Minor burn to operator,2,2,Thermal cut-off,RC-10,VR-2026-027,2,1
+H-11,Chemical / material,Cover cracks with incompatible disinfectant,"Ingress, infection risk",3,3,IFU compatibility table,RC-11,,3,2

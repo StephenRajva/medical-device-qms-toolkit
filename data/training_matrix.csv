@@ -1,0 +1,85 @@
+person,dept,doc_id,current_rev,trained_rev
+Meera (QA Manager),QA/RA,SOP-QA-001,02,02
+Meera (QA Manager),QA/RA,SOP-QA-002,05,05
+Meera (QA Manager),QA/RA,SOP-QA-003,03,03
+Meera (QA Manager),QA/RA,SOP-QA-004,06,06
+Meera (QA Manager),QA/RA,SOP-QA-005,04,04
+Meera (QA Manager),QA/RA,SOP-RA-001,05,05
+Meera (QA Manager),QA/RA,SOP-QA-006,06,05
+Meera (QA Manager),QA/RA,SOP-QA-007,02,02
+Meera (QA Manager),QA/RA,SOP-RA-002,01,01
+Meera (QA Manager),QA/RA,SOP-QA-008,01,01
+Meera (QA Manager),QA/RA,SOP-QA-009,04,04
+Meera (QA Manager),QA/RA,SOP-QA-010,06,06
+Meera (QA Manager),QA/RA,SOP-QA-011,03,03
+Meera (QA Manager),QA/RA,SOP-RA-003,04,04
+Arjun (RA Lead),QA/RA,SOP-QA-001,02,02
+Arjun (RA Lead),QA/RA,SOP-QA-002,05,04
+Arjun (RA Lead),QA/RA,SOP-QA-003,03,03
+Arjun (RA Lead),QA/RA,SOP-QA-004,06,06
+Arjun (RA Lead),QA/RA,SOP-QA-005,04,04
+Arjun (RA Lead),QA/RA,SOP-RA-001,05,05
+Arjun (RA Lead),QA/RA,SOP-QA-006,06,06
+Arjun (RA Lead),QA/RA,SOP-QA-007,02,02
+Arjun (RA Lead),QA/RA,SOP-RA-002,01,01
+Arjun (RA Lead),QA/RA,SOP-QA-008,01,01
+Arjun (RA Lead),QA/RA,SOP-QA-009,04,03
+Arjun (RA Lead),QA/RA,SOP-QA-010,06,06
+Arjun (RA Lead),QA/RA,SOP-QA-011,03,03
+Arjun (RA Lead),QA/RA,SOP-RA-003,04,04
+Karthik,R&D Software,SOP-QA-001,02,02
+Karthik,R&D Software,SOP-QA-002,05,05
+Karthik,R&D Software,SOP-RD-001,05,05
+Karthik,R&D Software,SOP-RD-002,02,02
+Karthik,R&D Software,SOP-RA-001,05,04
+Karthik,R&D Software,SOP-RD-003,04,04
+Divya,R&D Software,SOP-QA-001,02,02
+Divya,R&D Software,SOP-QA-002,05,05
+Divya,R&D Software,SOP-RD-001,05,04
+Divya,R&D Software,SOP-RD-002,02,02
+Divya,R&D Software,SOP-RA-001,05,04
+Divya,R&D Software,SOP-RD-003,04,04
+Suresh,R&D Mechanical,SOP-QA-001,02,02
+Suresh,R&D Mechanical,SOP-QA-002,05,05
+Suresh,R&D Mechanical,SOP-RD-001,05,05
+Suresh,R&D Mechanical,SOP-RD-002,02,02
+Suresh,R&D Mechanical,SOP-RA-001,05,05
+Suresh,R&D Mechanical,SOP-RD-003,04,04
+Nisha,R&D Mechanical,SOP-QA-001,02,02
+Nisha,R&D Mechanical,SOP-QA-002,05,05
+Nisha,R&D Mechanical,SOP-RD-001,05,05
+Nisha,R&D Mechanical,SOP-RD-002,02,02
+Nisha,R&D Mechanical,SOP-RA-001,05,05
+Nisha,R&D Mechanical,SOP-RD-003,04,04
+Farhan,V&V,SOP-QA-001,02,02
+Farhan,V&V,SOP-QA-002,05,05
+Farhan,V&V,SOP-RD-001,05,04
+Farhan,V&V,SOP-RA-001,05,05
+Farhan,V&V,SOP-QA-006,06,06
+Priya,V&V,SOP-QA-001,02,02
+Priya,V&V,SOP-QA-002,05,05
+Priya,V&V,SOP-RD-001,05,05
+Priya,V&V,SOP-RA-001,05,05
+Priya,V&V,SOP-QA-006,06,06
+Ravi,Manufacturing,SOP-QA-001,02,02
+Ravi,Manufacturing,SOP-QA-002,05,05
+Ravi,Manufacturing,SOP-MF-001,05,04
+Ravi,Manufacturing,SOP-MF-002,05,05
+Ravi,Manufacturing,SOP-QA-006,06,06
+Ravi,Manufacturing,SOP-QA-009,04,04
+Lakshmi,Manufacturing,SOP-QA-001,02,02
+Lakshmi,Manufacturing,SOP-QA-002,05,05
+Lakshmi,Manufacturing,SOP-MF-001,05,05
+Lakshmi,Manufacturing,SOP-MF-002,05,05
+Lakshmi,Manufacturing,SOP-QA-006,06,06
+Lakshmi,Manufacturing,SOP-QA-009,04,04
+Joseph,Service,SOP-QA-001,02,02
+Joseph,Service,SOP-QA-002,05,05
+Joseph,Service,SOP-SV-001,06,05
+Joseph,Service,SOP-QA-007,02,01
+Anand,Purchasing,SOP-QA-001,02,02
+Anand,Purchasing,SOP-QA-002,05,04
+Anand,Purchasing,SOP-PU-001,06,06
+Kavya,HR,SOP-QA-001,02,02
+Kavya,HR,SOP-QA-002,05,04
+Kavya,HR,SOP-HR-001,01,01
